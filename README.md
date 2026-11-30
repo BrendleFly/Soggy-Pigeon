@@ -12,6 +12,13 @@ It installs per user (no administrator rights, no .NET runtime needed) and
 never includes games: the app finds and launches the ones already on your
 computer.
 
+## Games
+
+One game works with Soggy Pigeon so far:
+[Pong Recompiled](https://github.com/BrendleFly/Pong-The-Next-Level-Decomp).
+Its page explains how to make a copy of your own disc with
+[redumper](https://github.com/superg/redumper) and install the game.
+
 ## Source
 
 The source code is not published here. This repository carries releases only.
